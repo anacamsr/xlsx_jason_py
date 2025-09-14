@@ -1,0 +1,25 @@
+{
+    "Netflx": {
+        "subGrupo": [
+            {
+                "col1": "Wandinha",
+                "col2": "Temporada 1 ",
+                "col3": 2022
+            },
+            {
+                "col1": "Wandinha",
+                "col2": "Temporada 2",
+                "col3": 2025
+            }
+        ]
+    },
+    "Prime": {
+        "subGrupo": [
+            {
+                "col1": "Daisy Jones & The Six",
+                "col2": "Temporada 1 ",
+                "col3": 2023
+            }
+        ]
+    }
+}
